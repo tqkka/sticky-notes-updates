@@ -1,4 +1,4 @@
 {
-  "version": "0.1.2",
-  "installer": "https://raw.githubusercontent.com/tqkka/sticky-notes-updates/main/sticky-notes-setup.exe"
+  "version": "0.1.3",
+  "installer": "https://api.github.com/repos/tqkka/sticky-notes-updates/contents/sticky-notes-setup.exe"
 }
